@@ -1,0 +1,6 @@
+{
+  "name": "LevelUp Daily",
+  "description": "A free habit and self-improvement coach for teens with daily streaks, ranks, study timer, guided workouts, focus lock, journal, and AI coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
